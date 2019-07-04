@@ -13,6 +13,7 @@ Creating: users could create the activity or choose the type you like, when the 
 Joining: people could choose the activity you like, if you agree with this plan, you can join the group and discuss about the activity. Then, decide if you want to pay it.
 
 Finding: when someone travel in strange place, he could decide whether to create an activity with local people when he feels alone. Or if someone have free time but don’t know what to do. The function will help them solve the problem
+
 For the initial phase of development, the scope of the product is defined as an APP, the APP including three main function and some function about location, payment, and match, as well as company information, security about userinfo. We will protect every users information and offer personalized service.
 
 Additionally, the initial phase of development will see only major cities supported by groupie, but further development will extend this functionality to more global locations.
