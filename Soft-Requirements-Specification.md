@@ -22,7 +22,7 @@ Functions that are not within the scope of this product, but which were consider
 
 Glossary:
 
-Term 	   Definition
+Term     /    Definition
 
  Creating：Create activity you like
 
