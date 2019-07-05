@@ -53,11 +53,17 @@ Groupie is an APP for people who want to expand relationship and know more frien
 
 # 4. User Stories
 ### 
-|Users|Response|
-|-----|---------|
-|Students|As a student, I want to make more friends and join some interesting activities I love, but my friends are not interested in. I want to know more friends which have same hobby and enrich my free time|
-|Elderly|I living by myself, I want to find a people to share my life or do something we like. My children seldom go home and talk to me|
-|Traveler|I like travelling, but sometimes I feel alone and boring when I go to a new city, I want to know more friends in this city and attend more activities|
+|Name|Role|Age|Motivation|Scenarios|Concerns|Tasks|Pain Points|
+|-----|---|---|----------|---------|--------|-----|-----------|
+|Matt Candin|Student|14|Invite others to some entertainment or study|Anti-café game club, bowling, park of attractions, cinema, shopping, joint view of films (from dif. homes)| Is it legal to provide this service to them?|Implement security measures to mitigate potential risk when meeting strangers|It's dangerous to talk with strangers|
+|Sophie Anniston|Student|16|New to the school/area and wants to meet new people of similar interests|looking to meet new people in new town; enjoys playing sport and video games|Is it legal to provide this service to them?|implement security measures to mitigate potential risk when meeting strangers|It's dangerous to talk with strangers; doesn't know anyone their age in this town|
+|Avery Samson|Student|18|Wants to meet new people and try new things while friends are travelling post-high school|Works in retail; spends free time at home watching TV/movies; wants to spend time with friends but all are travelling or working|May be they are already quite social people?|Implement security measures to mitigate potential risk when meeting strangers|Couldn't know the friends with the same interests|
+|Betty Grayson|Social People|60-75|Live by herself,nobody care|Plays bingo at local but otherwise doesn't hang out with many people except when family visits on occasion|Lack of understanding of how to use technology; may not be many people of similar age on the app to connect with|Make it super-easy in using; implement security measures to mitigate potential risk when meeting strangers|Lonely|
+|Traveler|-|-|like travelling, but sometimes feels alone and boring when I go to a new city, want to know more friends in this city and attend more activities|When they want to attend the activity with people but couldn't find in strange city|Very alone in free-time|Make them more easy to find people and join in based on their time|Strange|
+|Karaoke House|Third-party|-|Want to encourage people to come here and improve business|Business wants to expand and increase their customer base|Legitimacy of the company|-|-|
+# Other / Non-functional Requirements
+## Environmental Requirements
+## Hardware Requirements
 
  
 
