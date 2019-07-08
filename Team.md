@@ -21,6 +21,7 @@
 * Collaboration: Make our teamwork more efficient.
 * Communication: Continuous communication in the project to improve efficiency.
 * Encouragement: Group members encourage and help each other in the project.
+* Confidence:We are proud of our team, our project we do. We have enough confidence about every member in our team.
 
 ## Team Communication[[EX1](https://github.com/SummerProgram2018/AdvenShare/wiki#54-team-communication)]
 [[Groupie](https://github.com/summerprogram2019/groupie/wiki/Iteration_1)]
