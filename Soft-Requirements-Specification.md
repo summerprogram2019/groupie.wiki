@@ -9,7 +9,7 @@
 |Time Constraint|High| Ensure the team is highly organised and expectations of functionality|
 |Link of Different Components|High|Team member must ensure when developing individual components so that assembling the final product is a more seamless procedure| 
  # 2. Introduction
-## 2.1 goal
+## 2.1 Goal
 
 Groupie help your leisure time more abundant. We will offer you good platform to make more friends. Catering to single people, students, the elderly, and those people who don’t have much time to make friends. You could use groupie to create the activity you like, find the friends based on the same hobby. Send the massage about things you want to do. Waiting people’s reply. Or search the activities you want to join. Then, enjoying groupie. 
 
@@ -26,17 +26,16 @@ Groupie help your leisure time more abundant. We will offer you good platform to
 ## 2.3 Glossary:
 ### 
 |Term|Definition|
-|-------------|-----------------------------------------------------|
+|-------------|---------------------------|
 |Groupie|The name of this software product|
 
 	
 
 ## 2.4 Overview
 
-Groupie is an APP for people who want to expand relationship and know more friends, you can find the people with same hobby or interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
+Groupie is an APP for people who want to expand relationship and know more friends, you can find the people with same hobby or interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. They can create or select activity they want. Setting their requirements about activities such as age, costs... After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the students, elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
 
 # 3.User case
-
 ## 3.1 Actor & Stakeholder Table
 ### 
 |Actor|	              Description|
