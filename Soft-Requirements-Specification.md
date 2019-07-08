@@ -15,25 +15,18 @@ Groupie help your leisure time more abundant. We will offer you good platform to
 
 ## 2.2 Scope
 
-There are three main functions that constitute the scope of Groupie’s services: (Creating) Create activity you like. (Joining) Put the people which have same hobby together, (Finding) find the people to do same thing when you alone. 
-
-Creating: users could create the activity or choose the type you like, when the detail of activity was published online, people could see it and decide whether to join it. Based on this function, people could create the activity according to their free time anywhere. 
-
-Joining: people could choose the activity you like, if you agree with this plan, you can join the group and discuss about the activity. Then, decide if you want to pay it.
-
-Finding: when someone travel in strange place, he could decide whether to create an activity with local people when he feels alone. Or if someone have free time but don’t know what to do. The function will help them solve the problem.
-
-For the initial phase of development, the scope of the product is defined as an APP, the APP including three main function and some function about location, payment, and match, as well as company information, security about userinfo. We will protect every users information and offer personalized service.
-
-Additionally, the initial phase of development will see only major cities supported by groupie, but further development will extend this functionality to more global locations.
+### There are some functions that constitute the scope of Groupie’s services
+* Create＆select events: users could create the activity or choose the type you like, select different age which you want to join, and you can set/select the price which you could afford. When the detail of activity was published online, people could see it and decide whether to join it. Based on this function, people could create the activity according to their free time anywhere. 
+* Joining: people could choose the activity you like, if you agree with this plan, you can join the group and discuss about the activity. Then, decide if you want to pay it.
+* Events details: The event details including event requirements, activity description and specific details. Before you join the group, you can check the details.
+* Personal preferences: Users can set their preferences including their max cost and distance. Based on these data, users can use Groupie find their favorite activities more easier.
+* For the initial phase of development, the scope of the product is defined as an APP, the APP including three main function and some function about location, payment, and match, as well as company information, security about userinfo. We will protect every users information and offer personalized service.
+* Additionally, the initial phase of development will see only major cities supported by groupie, but further development will extend this functionality to more global locations.
 
 ## 2.3 Glossary:
 ### 
 |Term|Definition|
 |-------------|-----------------------------------------------------|
-|Creating|Create activity you like|
-|Joining|Put the people which have same hobby together|
-|Finding|Find the people to do same thing when you alone|
 |Groupie|The name of this software product|
 
 	
