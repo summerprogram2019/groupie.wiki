@@ -51,6 +51,8 @@ Relevant docs. diagrams
 * Leon: Prototype
 * Daisy:Related doc.
 * Leo:Database PHP
+### 08/7
+* Our group discuss the specific task about wiki, and added new task this week.  
 
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
