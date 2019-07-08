@@ -8,6 +8,10 @@
 |New Technology|High|Different students in team good at different technology, the team need learn from each other and share knowledge|
 |Time Constraint|High| Ensure the team is highly organised and expectations of functionality|
 |Link of Different Components|High|Team member must ensure when developing individual components so that assembling the final product is a more seamless procedure| 
+|Security of APP|High|We must sure security of users information, to protect users rights and interests.|
+|Feasible of function|Medium|Some function probably couldn't make sense completely early. The team should update continually.|
+|The degree of users demand|High|Based on users requirements to exploit each function.|
+
  # 2. Introduction
 ## 2.1 Goal
 
