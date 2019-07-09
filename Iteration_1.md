@@ -10,8 +10,9 @@
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
 ## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+### Why
 The goal of the first design iteration was to create and document the creation of a prototype focus group system. This system would compose of both a website for company-side use and an android application for focus group participant use. A summary of the iteration goals is provided below:
-
+### How
 Our design process included:
 * The roles of each of our team members;
 * Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
