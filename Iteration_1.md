@@ -21,10 +21,17 @@ To document our design process including:
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
 [[Groupie](https://github.com/summerprogram2019/groupie/wiki/Team-Roles)]
+
+[[Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)]
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### [[Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)]
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
+|Task|Hour|
+|----|----|
+
 #### Screen shots
+
 
 ## Documentation
 Relevant docs. diagrams
@@ -66,6 +73,13 @@ Relevant docs. diagrams
 
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
+* After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
+01/07/19
+### 
+|Keep|Problems|Try|
+|----|--------|---|
+|Division of jobs based on everyone skill and technology, it makes progress faster and efficient. We help each other. |Different language probably make team communication not easy.|We are trying to communicate actively.
+ 
 
 
 ### Process, Methods & Tools
