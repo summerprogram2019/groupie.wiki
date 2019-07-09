@@ -15,7 +15,7 @@
  # 2. Introduction
 ## 2.1 Goal
 
-Groupie help your leisure time more abundant. We will offer you good platform to make more friends. Catering to single people, students, the elderly, and those people who don’t have much time to make friends. You could use groupie to create the activity you like, find the friends based on the same hobby. Setting your preferences. Create the activity and appeal your friends. Or search the activities you want to join. Then, enjoying groupie. 
+Groupie help your leisure time more abundant. We will offer you better approach  to make more friends. Catering to single people, students, the elderly, traveler, and those people who don’t have much time to make friends. You could use groupie to create the activity you like, find the friends based on the same hobby. Setting your preferences. Create the activity and appeal your friends. Or search the activities you want to join. Then, enjoying groupie. 
 
 ## 2.2 Scope
 
