@@ -16,7 +16,9 @@ To document our design process including:
 * The roles of each of our team members;
 * Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
 * An overview of our design, including system flow charts and paper prototypes, user interface
-* Focus on main function to design  
+* Focus on main functions to begin designing
+  * A functional server
+  * A login, welcome and user profile screen
 
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
