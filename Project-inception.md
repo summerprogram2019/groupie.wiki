@@ -1,9 +1,9 @@
 # Project Inception / Planning Page
 
 ### Process [[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#21-process)]
-The final plan and idea, Groupie, was conceptualized through a process of outlining ideas/app features and then eliminating based on feasibility (relative to individual skill of team members) and popularity. Initially, ideas for the app were proposed and briefly outlined, then, according to the feasibility and popularity of the idea, they were eliminated. 
+The final plan and idea, Groupie, was conceptualized through a process of outlining ideas/app features and then eliminating based on feasibility (relative to individual skill of team members) and popularity. 
 
-
+Once an idea (Groupie) was isolated, group members individually brainstormed app features that applied to the Groupie application. Once these features were shared, they were voted on, based on popularity and the feasibility of the idea.
 
 ### Initial Feature List[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#initial-feature-list)]
 
