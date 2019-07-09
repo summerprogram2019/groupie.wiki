@@ -10,9 +10,17 @@
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
 ## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+The goal of the first design iteration was to create and document the creation of a prototype focus group system. This system would compose of both a website for company-side use and an android application for focus group participant use. A summary of the iteration goals is provided below:
+
+To document our design process including:
+* The roles of each of our team members;
+* Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
+* An overview of our design, including system flow charts and paper prototypes, user interface
+* Focus on main function to design  
+
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
-
+[[Groupie](https://github.com/summerprogram2019/groupie/wiki/Team-Roles)]
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
@@ -53,6 +61,8 @@ Relevant docs. diagrams
 * Leo:Database PHP
 ### 08/07/19
 * Our group discuss the specific task about wiki, and added new task this week.  
+### 09/07/19
+* Brae pushed some breaking changes to master, so everyone should pull before they get to start.
 
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
