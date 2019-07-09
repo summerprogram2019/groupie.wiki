@@ -52,5 +52,4 @@ A strict coding convention was not followed, rather programmers aimed for neat a
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
 ### Testing Strategy[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#testing-strategy)]
-
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
+Whilst nothing formal has been outlined, manual testing of edge cases will commence when the app is functional. Automated testing maybe developed down the line, if there is time.
