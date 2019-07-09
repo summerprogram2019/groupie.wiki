@@ -5,7 +5,7 @@ The final plan and idea, Groupie, was conceptualized through a process of outlin
 
 Once an idea (Groupie) was isolated, group members individually brainstormed app features that applied to the Groupie application. Once these features were shared, they were voted on, based on popularity and the feasibility of the idea.
 
-The next step in the planning process was to assign roles to group members based on individual strength and experience. These roles can be view [here]()
+The next step in the planning process was to assign roles to group members based on individual strength and experience. These roles can be view [here](https://github.com/summerprogram2019/groupie/wiki/Team-Roles).
 
 ### Initial Feature List[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#initial-feature-list)]
 
