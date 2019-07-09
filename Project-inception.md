@@ -41,6 +41,7 @@ The Android Studio SDK was chosen as the primary development kit for application
 Server code was developed using the text editor Vim and the language PHP.
 
 ### Deployment[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
+Initially, the application is being developed for use on mobile and can be downloaded from the app store. A conceptual website may be developed at a later date.
 
 ### Version Control[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#version-control)]
 
