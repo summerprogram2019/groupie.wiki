@@ -44,9 +44,10 @@ Server code was developed using the text editor Vim and the language PHP.
 Initially, the application is being developed for use on mobile and can be downloaded from the app store. A conceptual website may be developed at a later date.
 
 ### Version Control[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#version-control)]
+GitHub is the chosen repository; individual programmers will develop their task (eg. the server code), then upload their work to their individual branch within the repository. Once the task is developed and the programmer is satisfied, they will merge their branch with the 'master' branch.
 
 ### Coding Convention[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#coding-convention)]
-
+A strict coding convention was not followed, rather programmers aimed for neat and modular code, as well as loosely following the [Dart Guidelines](https://dart.dev/guides/language/effective-dart/style).
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
