@@ -1,10 +1,12 @@
 # Project Inception / Planning Page
 
 ### Process [[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#21-process)]
-We use a hybrid of waterfall and Scrum processes due to the very limited time of this program.
+The final plan and idea, Groupie, was conceptualized through a process of outlining ideas/app features and then eliminating based on feasibility (relative to individual skill of team members) and popularity. Initially, ideas for the app were proposed and briefly outlined, then, according to the feasibility and popularity of the idea, they were eliminated. 
+
+
+
 ### Initial Feature List[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#initial-feature-list)]
 
-0.
 
 ### Initial Planning
 
