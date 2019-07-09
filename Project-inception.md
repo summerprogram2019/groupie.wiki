@@ -23,10 +23,10 @@ The next step in the planning process was to assign roles to group members based
 |---|------|----------|----------|
 | 1 | Competitors | High | Emphasize innovative features |
 | 2 | New Technology | Medium | Take brief online courses and rely on technology at least one team member is familiar with |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-| 4 | Lack of Technical/Business Skill| Low | Diversity will help us overcome problems |
-| 5 | New Team | Low | Diversity will help us overcome problems |
-| 6 | New Team | Low | Diversity will help us overcome problems |
+| 3 | New Team | Low | Make early introductions and become familiar with each other outside of SOVO |
+| 4 | Lack of Technical/Business Skill| Low | Diversity of skill sets within the team results in this becoming minor, however, team members will share technical knowledge and address problems as a cohesive team |
+| 5 | Insufficient Market Research | Low | Consistent research of consumer habits and competition |
+| 6 | Cost | Low | Online development through GitHub and Flutter is free |
 
 
 
