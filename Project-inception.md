@@ -17,14 +17,18 @@ The next step in the planning process was to assign roles to group members based
 
 ## Initial Planning
 
-
 ### Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 1 | Competitors | High | Emphasize innovative features |
+| 2 | New Technology | Medium | Take brief online courses and rely on technology at least one team member is familiar with |
 | 3 | New Team | Low | Diversity will help us overcome problems |
+| 4 | Lack of Technical/Business Skill| Low | Diversity will help us overcome problems |
+| 5 | New Team | Low | Diversity will help us overcome problems |
+| 6 | New Team | Low | Diversity will help us overcome problems |
+
+
 
 ## Development[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
