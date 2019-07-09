@@ -12,13 +12,15 @@
 ## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
 The goal of the first design iteration was to create and document the creation of a prototype focus group system. This system would compose of both a website for company-side use and an android application for focus group participant use. A summary of the iteration goals is provided below:
 
-To document our design process including:
+Our design process included:
 * The roles of each of our team members;
 * Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
 * An overview of our design, including system flow charts and paper prototypes, user interface
+* Beginning a comprehensive and detailed wiki outlining the project
 * Focus on main functions to begin designing
   * A functional server
-  * A login, welcome and user profile screen
+  * A login, welcome, preferences and user profile screen
+  * App features that allow users to communicate with each other and share events
 
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
