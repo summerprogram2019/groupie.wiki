@@ -15,7 +15,7 @@ The next step in the planning process was to assign roles to group members based
 * Interactivity with friends and unfamiliar users
 * Editing and settings pages
 
-### Initial Planning
+## Initial Planning
 
 
 ### Risk Management
