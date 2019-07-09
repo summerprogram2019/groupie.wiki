@@ -32,7 +32,13 @@ The next step in the planning process was to assign roles to group members based
 
 ## Development[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
+### Initial Architecture
+Currently, the project has two technical areas of interest, the server and the application design. When the user logs into the application through mobile, their login details sync to the server and, if they are a featured user, their data is loaded into the online application for further use.
+
 ### Tools[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#tools)]
+The Android Studio SDK was chosen as the primary development kit for application development. The language chosen for development was Dart, with flutter toolkit components. Android Studio was also linked to Android and IOS emulators for simulation of the applications on individual laptops. 
+
+Server code was developed using the text editor Vim and the language PHP.
 
 ### Deployment[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
@@ -40,7 +46,6 @@ The next step in the planning process was to assign roles to group members based
 
 ### Coding Convention[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#coding-convention)]
 
-### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
