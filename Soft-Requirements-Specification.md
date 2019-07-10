@@ -37,7 +37,7 @@ Groupie help your leisure time more abundant. We will offer you better approach 
 
 ## 2.4 Overview
 
-Groupie is an APP for people who want to expand relationship and know more friends, you can find the people with same hobby or interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. They can create or select activity they want. Setting their requirements about activities such as age, costs... After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the students, elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
+Groupie offers feature platform for people who like socializing, you can find the people with same hobby or interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. They can create or select activity they want. Setting their requirements about activities such as age, costs... After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the students, elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
 
 # 3.User case
 ## 3.1 Actor & Stakeholder Table
