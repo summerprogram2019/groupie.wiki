@@ -19,5 +19,9 @@ Once you select the Sign Up button on the welcome page, you will go through our 
 Once you have created your account, you can begin adding your personal touch. Make sure to include a photo of yourself and a bio describing yourself.
 
 ## Participating in Events
+### Joining an Event
+Once logged in, you'll be directed to the events page. This is where you can swipe through events happening in your area. You can also add your preferences to your profile, so that you can find your hobbies easily on the events page.
+
+### Creating an Event
 
 ## Connecting with other Groupies
