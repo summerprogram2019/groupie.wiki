@@ -23,5 +23,6 @@ Once you have created your account, you can begin adding your personal touch. Ma
 Once logged in, you'll be directed to the events page. This is where you can swipe through events happening in your area. You can also add your preferences to your profile, so that you can find your hobbies easily on the events page.
 
 ### Creating an Event
+You need to specify the location and time of the event, as well as a short description. 
 
 ## Connecting with other Groupies
