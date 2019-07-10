@@ -1,11 +1,11 @@
-##Introduction
-###Purpose
-###Contents
+## Introduction
+### Purpose
+### Contents
 
-##Creating Your Account
-###Login
-###Profile
+## Creating Your Account
+### Login
+### Profile
 
-##Adding Events
+## Adding Events
 
-##Making Friends
+## Making Friends
