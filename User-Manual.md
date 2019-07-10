@@ -12,8 +12,11 @@ Groupie is an interactive application where users can befriend other users and p
 
 
 ## Creating Your Account
-### Login
+### Sign Up
+Once you select the Sign Up button on the welcome page, you will go through our disclaimer page, and then to the Sign Up page. This is where you enter your email address and password. You need a valid email address and a secure password to create a Groupie account. 
+
 ### Profile
+Once you have created your account, you can begin adding your personal touch. Make sure to include a photo of yourself and a bio describing yourself.
 
 ## Participating in Events
 
