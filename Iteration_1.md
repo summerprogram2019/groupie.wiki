@@ -85,7 +85,9 @@ View the Soft Design Specifications and the Software Requirements Specification 
 * Our group discuss the specific task about wiki, and added new task this week.  
 ### 09/07/19
 * Brae pushed some breaking changes to master, so everyone should pull before they get to start.
-
+### 10/07/19
+Laura: preparing PPT about presentation on Friday. 
+Continue perfect project.
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 * After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
