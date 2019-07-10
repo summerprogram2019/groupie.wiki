@@ -21,7 +21,7 @@ Groupie help your leisure time more abundant. We will offer you better approach 
 
 ### There are some functions that constitute the scope of Groupie’s services
 * Create＆select events: users could create the activity or choose the type you like, select different age which you want to join, and you can set/select the price which you could afford. When the detail of activity was published online, people could see it and decide whether to join it. Based on this function, people could create the activity according to their free time anywhere. 
-* Joining: people could choose the activity you like, if you agree with this plan, you can join the group and discuss about the activity. Then, decide if you want to pay it.
+* Accept/Reject: Originator could choose if to pass people requests online, check users information, accept it or reject.
 * Events details: The event details including event requirements, activity description and specific details. Before you join the group, you can check the details.
 * Personal preferences: Users can set their preferences including their max cost and distance. Based on these data, users can use Groupie find their favorite activities more easier.
 * For the initial phase of development, the scope of the product is defined as an APP, the APP including three main function and some function about location, payment, and match, as well as company information, security about userinfo. We will protect every users information and offer personalized service.
