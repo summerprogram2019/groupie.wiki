@@ -26,3 +26,6 @@ Once logged in, you'll be directed to the events page. This is where you can swi
 You need to specify the location and time of the event, as well as a short description. 
 
 ## Connecting with other Groupies
+Groupies can connect through shared events. Once you sign up to an event, you can chat to the other group members and share your interests. 
+
+Groupie takes the safety of our users very seriously. Age limits can be imposed on events. 
