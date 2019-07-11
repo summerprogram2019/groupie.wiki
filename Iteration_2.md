@@ -1,4 +1,4 @@
-# Iteration 1
+# Iteration 2
 ### Content
 * [Iteration Goals](#iteration-goalsex1)
 * [Team Roles](#team-rolesex1)
@@ -11,18 +11,13 @@
 
 ## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
 
-The goal of the first design iteration was to create and document the creation of a prototype application. This system would compose of an android application for individual use. A summary of the iteration goals is provided below:
+The goal of the second design iteration was to develop and program the application and a working database/server. A summary of the iteration goals is provided below:
 
 Our design process included:
-* The roles of each of our team members;
-* Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
-* An overview of our design, including system flow charts and paper prototypes, user interface
-* Beginning a comprehensive and detailed wiki outlining the project
-* Focus on main functions to begin designing
-  * A functional PHP-based server
-  * A login, welcome, preferences and user profile screen
-  * App features that allow users to communicate with each other and share events
-
+* Becoming familiar with the programming language and development environment;
+* Developing a design layout in Adobe XD
+* Translating the design artboards into application pages (eg. login, profile pages)
+* Programming and synthesizing a reliable server
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
 # Roles and Task
@@ -41,11 +36,6 @@ Our design process included:
 [[Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)]
 ## Task Management
 A team Trello board was created for effective time and task management. Click [here](https://trello.com/b/YSYcmq54/dumplingsgroupie) to view the board.
-
-#### [[Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)]
-#### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
-
-#### Screen shots
 
 
 ## Documentation
@@ -95,16 +85,10 @@ View the Soft Design Specifications and the Software Requirements Specification 
 * Continuing perfect project and related documents
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
-* After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
-01/07/19
-### 
-|Keep|Problems|Try|
-|----|--------|---|
-|Division of jobs based on everyone skill and technology, it makes progress faster and efficient. We help each other. |Different language probably make team communication not easy.|We are trying to communicate actively.
- 
+* There were some issues with familiarity in the chosen programming language (Dart), as well as problems using Android Studio and the built-in emulators. This was solved through online research, as well as patience (the Android Studio SDK is tedious to download)
 
 
 ### Process, Methods & Tools
 
 ## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
-- Link to [[Iter2]] page
+- Link to [[Iter2]()] page
