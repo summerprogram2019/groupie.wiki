@@ -91,4 +91,5 @@ View the Soft Design Specifications and the Software Requirements Specification 
 ### Process, Methods & Tools
 
 ## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
-- Link to [[Iter2]()] page
+Iteration 3 will involve a business model
+- Link to [[Iter3]()] page
