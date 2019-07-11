@@ -3,11 +3,11 @@ For these two weeks, we need to translate the idea of your product to a product 
 ##  1.Related docs.  
   To formulate a solution of your product, some docs needs to be done, which includes but not limited to:  
   * [Soft Requirements Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Requirements-Specification). project vision and scope. 
-1. [Groupie](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification)  
+1. [Groupie-SRS](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification)  
   * [Soft Design Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Design-Specification). 
-1. [Groupie](https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) 
+1. [Groupie-SDS](https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) 
   * [Iteration_1](https://github.com/SummerProgram2018/Project-Template/wiki/Iteration_1). For the functions to be implemented, please document them in [Iteration_1](https://github.com/SummerProgram2018/Project-Template/wiki/Iteration_1).  
-1. [Groupie](https://github.com/summerprogram2019/groupie/wiki/Iteration_1)
+1. [Groupie-Iteration_1](https://github.com/summerprogram2019/groupie/wiki/Iteration_1)
 ## 2.Project demo. 
   As a part of solution, Project prototype is indispensable, meanwhile we strongly suggest your team to implement some core functions which is more persuasive from the technical point of view and it will help us to walk through the whole software development processes as well. 
 ## 3. Team & Roles
