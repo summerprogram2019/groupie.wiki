@@ -86,6 +86,7 @@ View the Soft Design Specifications and the Software Requirements Specification 
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 * There were some issues with familiarity in the chosen programming language (Dart), as well as problems using Android Studio and the built-in emulators. This was solved through online research, as well as patience (the Android Studio SDK is tedious to download)
+* We also encountered some difficulties with team cohesion, specifically the allocation of roles, who was doing what, etc. To remedy this, a Trello board was created and followed.
 
 
 ### Process, Methods & Tools
