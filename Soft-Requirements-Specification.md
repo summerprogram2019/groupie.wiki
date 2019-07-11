@@ -1,3 +1,5 @@
+
+***
 # 1. Prototype and Risk Status
 ### 
 |Risk|Severity|response|
@@ -22,12 +24,12 @@ Create your event to appeal to new friends, or search the activities you want to
 ## 2.2 Scope
 
 ### There are some functions that constitute the scope of Groupie’s services
-* Create＆select events: users could create the activity or choose the type you like, select different age which you want to join, and you can set/select the price which you could afford. When the detail of activity was published online, people could see it and decide whether to join it. Based on this function, people could create the activity according to their free time anywhere. 
-* Accept/Reject: Originator could choose if to pass people requests online, check users information, accept it or reject.
-* Events details: The event details including event requirements, activity description and specific details. Before you join the group, you can check the details.
-* Personal preferences: Users can set their preferences including their max cost and distance. Based on these data, users can use Groupie find their favorite activities more easier.
-* For the initial phase of development, the scope of the product is defined as an APP, the APP including three main function and some function about location, payment, and match, as well as company information, security about userinfo. We will protect every users information and offer personalized service.
-* Additionally, the initial phase of development will see only major cities supported by groupie, but further development will extend this functionality to more global locations.
+* Create＆select events: Create the activity or choose types of activities that you like, select different age brackets which you want to join, and you can set the price which you could afford. When the detail of activity is published, other users can see it and decide whether to join or not. Based on this function, users can create an event based on when they are free at anytime. 
+* Accept/Reject: Event Creator can choose if to other users can join an event or not after they have requested to join after checking available user information.
+* Events details: The event details including event requirements, activity description and other specific details. Before you join the group, you are able to check the details to see if it suits you.
+* Personal preferences: Users can set their preferences, including their max cost and distance. Based on these data, users can use Groupie find their favorite activities easier.
+* For the initial phase of development, the scope of the product is defined as a mobile application, which incorporates three main functions: create an event, join an event and accept/reject a user's request to join, as well as other minor functionality regarding event details, as well as company information, security for user info. We will protect every users information and offer personalized service.
+* The initial phase of development will see only major cities supported by Groupie, but further development will extend this functionality to more global locations.
 
 ## 2.3 Glossary:
 ### 
@@ -39,7 +41,7 @@ Create your event to appeal to new friends, or search the activities you want to
 
 ## 2.4 Overview
 
-Groupie offers feature platform for people who like socializing, you can find the people with same hobby or interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. They can create or select activity they want. Setting their requirements about activities such as age, costs... After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the students, elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
+Groupie offers a platform for people to connect with other users who share similar interests. To enrich your leisure time, surprise your boring life. Groupie allows users to create an account to either become the innovator of activity or participants. Users could attend various activity based on their preferences. They can create or select activity they want. Setting their requirements about activities such as age, costs... After successful searching, users could choose the activity and add chat box. Finally, users can begin their activity with friends. With a special focus on the students, elderly and traveler, Groupie is an ideal solution for ensuring that everyone can attend activity efficiently.
 
 # 3.User case
 ## 3.1 Actor & Stakeholder Table
@@ -67,3 +69,5 @@ Groupie offers feature platform for people who like socializing, you can find th
 
 
 
+
+***
