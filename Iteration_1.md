@@ -107,4 +107,4 @@ View the Soft Design Specifications and the Software Requirements Specification 
 ### Process, Methods & Tools
 
 ## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
-- Link to [[Iter2]] page
+- Link to [Iter2](https://github.com/summerprogram2019/groupie/wiki/Iteration_2) page
