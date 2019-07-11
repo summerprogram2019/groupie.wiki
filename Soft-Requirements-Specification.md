@@ -15,7 +15,9 @@
  # 2. Introduction
 ## 2.1 Goal
 
-Groupie help your leisure time more abundant. We will offer you better approach  to make more friends. Catering to single people, students, the elderly, traveler, and those people who don’t have much time to make friends. You could use groupie to create the activity you like, find the friends based on the same hobby. Setting your preferences. Create the activity and appeal your friends. Or search the activities you want to join. Then, enjoying groupie. 
+Groupie aims to enhance your leisure time through providing a unique and specialised platform to meet new people and create strong bonds with people who share similar interests. The application caters towards a broad range of users, including, but not limited to: singles, students, the elderly, travelers, and those people who lack the time to make friends. Users are able to create an event for an activity that they are interested in and post it to the application, where other users who enjoy the same activity are able to find the event and connect with you. When searching or creating an event, Groupie caters to your preferences by allowing flexibility in specific factors including distance and the age range of the people you are connecting with. 
+
+Create your event to appeal to new friends, or search the activities you want to join. Finally, meet up and create new friendships and experiences. 
 
 ## 2.2 Scope
 
