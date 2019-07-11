@@ -6,9 +6,9 @@
 
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
-- [[user manual]]
-- [[Soft-Design-Specification]]
-- [[SDS-Review-Summary]]
+- [User manual](https://github.com/summerprogram2019/groupie/wiki/User-Manual)
+- [Soft-Design-Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification)
+- [SRS-Review-Summary](https://github.com/summerprogram2019/groupie/wiki/SRS-Review-Summary)
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
