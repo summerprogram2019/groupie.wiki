@@ -89,6 +89,10 @@ View the Soft Design Specifications and the Software Requirements Specification 
 * Laura: preparing PPT about presentation on Friday. 
 * Continue perfect project.
 * Leo:Database PHP endpoints
+### 11/07/19
+* PowerPoint about presentation 
+* Nikita:Apply to event
+* Continuing perfect project and related documents
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 * After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
