@@ -38,12 +38,14 @@ Our design process included:
 |Leo|Software Engineering|Programmer|User interface|
 
 ## Task Management
+### [Groupie Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)
 A team Trello board was created for effective time and task management. 
-#### [Groupie Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)
-Additionally, the team utilised GitHub's 'Issues' functionality to report bugs and assign the relevant team member to correct the issue.
-#### [Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)
 
-#### Total Estimation
+### [Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)
+Additionally, the team utilised GitHub's 'Issues' functionality to report bugs and assign the relevant team member to correct the issue.
+
+
+### Total Estimation
 The first iteration of this project is to be completed on 5/07/2019. A breakdown of tasks with the estimated work hours is described in the below table. Note: Time estimates do not account for initial project brainstorm at the beginning of the week or time taken to learn a new language and framework for those who had not used Dart or Flutter before.
 ###
 |Task|Estimate|
@@ -56,7 +58,7 @@ The first iteration of this project is to be completed on 5/07/2019. A breakdown
 |Profile page|   10 |
 |Initial database integration|   30 |
 
-#### Screen shots
+### Screen shots
 * Basic Home screen (2/07/2019)  
 * Prototype Design (3/07/2019)  
 * Login/Sign up screen (3/07/2019)   
