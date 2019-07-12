@@ -1,7 +1,3 @@
-The SRS review summary should contain the following:
-* Groupie
-* Problems that came up with the SRS itself
-
 | # | Issue |
 |---|-------|
 | 1 | Make sure Non-functional requirements  |
