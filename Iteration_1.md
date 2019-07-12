@@ -9,7 +9,7 @@
 * [Process, Methods & Tools](Process-Methods--Tools)
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
-## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+## Iteration Goals
 
 The goal of the first design iteration was to create and document the creation of a prototype application. This system would compose of an android application for individual use. A summary of the iteration goals is provided below:
 
@@ -24,7 +24,7 @@ Our design process included:
   * App features that allow users to communicate with each other and share events
 
 
-## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
+## Team Roles
 # Roles and Task
 ###
 |Name|Degree|1st Role|2nd Role|
@@ -37,15 +37,13 @@ Our design process included:
 |Daisy|Human Resource|Related Documentation in wiki(Besides Technical's knowledge)|Business Plan|
 |Leo|Software Engineering|Programmer|User interface|
 
-
-[[Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)]
 ## Task Management
 A team Trello board was created for effective time and task management. 
 #### [Groupie Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)
 Additionally, the team utilised GitHub's 'Issues' functionality to report bugs and assign the relevant team member to correct the issue.
 #### [Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)
 
-#### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
+#### Total Estimation
 The first iteration of this project is to be completed on 5/07/2019. A breakdown of tasks with the estimated work hours is described in the below table. Note: Time estimates do not account for initial project brainstorm at the beginning of the week or time taken to learn a new language and framework for those who had not used Dart or Flutter before.
 ###
 |Task|Estimate|
