@@ -1,7 +1,6 @@
 # Iteration 2
 ### Content
-* [Iteration Goals](#iteration-goalsex1)
-* [Team Roles](#team-rolesex1)
+* [Iteration Goals](#iteration-goals)
 * [Task Management](#task-management)
 * [Documentation](#Documentation)
 * [Meeting Summaries](#Meeting-Summaries)
@@ -11,20 +10,26 @@
 
 ## Iteration Goals
 
-The goal of the second design iteration was to develop and program the application and a working database/server. A summary of the iteration goals is provided below:
+The goal of the second design iteration was to develop and program the application and integrate this with a working database. A summary of the iteration goals is provided below:
 
 Our design process included:
-* Finalising pages and database integration from [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1) 
-* 
-
-## Team Roles
+* Finalising pages and database integration from [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1); 
+* Continued integration of frontend to the backend;
+* Continued documentation of work in the wiki; and 
+* Main functions of the application:
+  * Event creation and preview;
+  * Completed functionality of the swipe homescreen;
+  * Edit profile;
+  * Settings; and
+  * View upcoming events.
 
 ## Task Management
 The team continued to refer to and regularly update the trello board that was create at the beginning of the development phase. 
 ### [Groupie Trello Board](https://trello.com/b/YSYcmq54/dumplingsgroupie)
 
-## Task Estimation
+### Task Estimation
 The final iteration for the summer program ends on 12/07/2019 with a afternoon presentation. In order to meet this milestone, the following estimation of work was devised.
+###
 |Task|Estimate|
 |----|------|
 |Finalise Iteration 1|   20 |
@@ -39,7 +44,7 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 |Formatting|   5|
 
 ## Documentation
-Documentation of the project continued in this second iteration phase of the 
+Documentation of the project continued in this second iteration phase of the program, following the same design and requirement specifications that were outlined in [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1)
 
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
 ### 7/08/19
