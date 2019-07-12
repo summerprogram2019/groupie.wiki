@@ -47,8 +47,6 @@ GitHub is the chosen repository; individual programmers will develop their task 
 
 ### Coding Convention
 A strict coding convention was not followed, rather programmers aimed for neat and modular code, as well as loosely following the [Dart Guidelines](https://dart.dev/guides/language/effective-dart/style).  
-This doesn't seem like your actual architecture.
-
 
 ### Testing Strategy
 Whilst nothing formal has been outlined, manual testing of edge cases will commence when the app is functional. Automated testing maybe developed down the line, if there is time.
