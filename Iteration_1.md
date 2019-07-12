@@ -40,9 +40,11 @@ Our design process included:
 
 [[Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)]
 ## Task Management
-A team Trello board was created for effective time and task management. Click [here](https://trello.com/b/YSYcmq54/dumplingsgroupie) to view the board.
+A team Trello board was created for effective time and task management. 
+#### [Groupie Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)
+Additionally, the team utilised GitHub's 'Issues' functionality to report bugs and assign the relevant team member to correct the issue.
+#### [Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)
 
-#### [[Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)]
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
 
 #### Screen shots
