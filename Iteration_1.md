@@ -57,7 +57,13 @@ The first iteration of this project is to be completed on 5/07/2019. A breakdown
 |Initial database integration|   30 |
 
 #### Screen shots
-
+Basic Home screen (2/07/2019)  
+Prototype Design (3/07/2019)  
+Login/Sign up screen (3/07/2019)   
+Database Setup (4/07/2019)  
+Other login functionality (5/07/2019)  
+Profile page (5/07/2019)  
+Initial database integration (ongoing)
 
 ## Documentation
 View the [Soft Design Specifications](https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception](https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
