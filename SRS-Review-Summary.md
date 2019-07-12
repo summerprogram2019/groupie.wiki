@@ -8,7 +8,8 @@ The SRS review summary should contain the following:
 | 2 | The feasible of risk analysis      |
 
 Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS.)
+
+Any issues/bugs that emerged throughout development were mostly discussed as a team or added as another task to Trello. Occaisionally, bugs were also listed as issues on GitHub and assigned to the relevant group member. Wiki page assignments are as below:
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
