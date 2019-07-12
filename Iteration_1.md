@@ -86,18 +86,18 @@ View the [Soft Design Specifications](https://github.com/summerprogram2019/group
 * Eliza: Mobile login/signup Screens
 * Laura: User profile
 * Nikita: Set up AVD, Add a new event
-* Brae:set up remote server, Fixing Eliza
+* Brae: set up remote server, Fixing Eliza
 * Leon: Prototype
-* Daisy:User documentation
-* Leo:Database PHP
+* Daisy: User documentation
+* Leo: Database PHP
 ### 7/05/19
 * Eliza: Mobile login/signup Screens,Fixing Brae
 * Laura: User profile
 * Nikita: Set up AVD, Add a new event
-* Brae:Fixing Eliza, set up remote Server
+* Brae: Fixing Eliza, set up remote Server
 * Leon: Prototype
-* Daisy:Related doc.
-* Leo:Database PHP
+* Daisy: Related doc.
+* Leo: Database PHP
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 7/01/2019:
