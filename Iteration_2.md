@@ -9,37 +9,37 @@
 * [Process, Methods & Tools](Process-Methods--Tools)
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
-## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+## Iteration Goals
 
 The goal of the second design iteration was to develop and program the application and a working database/server. A summary of the iteration goals is provided below:
 
 Our design process included:
-* Becoming familiar with the programming language and development environment;
-* Developing a design layout in Adobe XD
-* Translating the design artboards into application pages (eg. login, profile pages)
-* Programming and synthesizing a reliable server
+* Finalising pages and database integration from [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1) 
+* 
 
-## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
-# Roles and Task
-###
-|Name|Degree|1st Role|2nd Role|
-|----|------|--------|--------|
-|Eliza Bennett|Software Engineering // Business Management|Manager|Programmer|
-|Leon Karstens|	Software Engineering|Programmer|Designer|
-|Nikita Lisovetin|Software Engineering|	Programmer|UI documentation (concept description)|
-|Laura Davis|Electrical Engineering // Bachelor of Arts|Programmer|Technical documentation|
-|Brae Webb|Computer Science (Honours)|Lead Programmer|Quality control|
-|Daisy|Human Resource|Related Documentation in wiki(Besides Technical's knowledge)|Business Plan|
-|Leo|Software Engineering|Programmer|User interface|
+## Team Roles
 
-
-[[Trello](https://trello.com/b/YSYcmq54/dumplingsgroupie)]
 ## Task Management
-A team Trello board was created for effective time and task management. Click [here](https://trello.com/b/YSYcmq54/dumplingsgroupie) to view the board.
+The team continued to refer to and regularly update the trello board that was create at the beginning of the development phase. 
+### [Groupie Trello Board](https://trello.com/b/YSYcmq54/dumplingsgroupie)
 
+## Task Estimation
+The final iteration for the summer program ends on 12/07/2019 with a afternoon presentation. In order to meet this milestone, the following estimation of work was devised.
+|Task|Estimate|
+|----|------|
+|Finalise Iteration 1|   20 |
+|Create Event screens|   30 |
+|Accept/Decline event on Swipe|   20 |
+|Settings screen|   10 |
+|Navigation|   10|
+|Edit Profile (incl. update profile picture)|   15 |
+|Continued database integration|   40 |
+|Upcoming Events page|   10|
+|Event Preview|   5|
+|Formatting|   5|
 
 ## Documentation
-View the [Soft Design Specifications] (https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception] (https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
+Documentation of the project continued in this second iteration phase of the 
 
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
 ### 7/08/19
