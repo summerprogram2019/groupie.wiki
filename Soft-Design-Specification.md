@@ -14,7 +14,7 @@
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
  
 ### Deployment Diagrams
-![](https://github.com/summerprogram2019/groupie/raw/master/WechatIMG128.jpeg)
+![](https://github.com/summerprogram2019/groupie/blob/master/1.png)
 
 ### CRC Cards & Class Diagrams
 
