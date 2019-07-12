@@ -102,12 +102,19 @@ View the [Soft Design Specifications](https://github.com/summerprogram2019/group
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 7/01/2019:
-The division of labor among team members was discussed and finalized throughout the course of this day. 
+The division of labor among team members was discussed and finalized throughout the course of this day. Some issues were encountered with inter-team communication, as the cross-cultural aspect of our team means that there is no common first language shared amongst the team.
 ### 
 |Keep|Problems|Try|
 |----|--------|---|
 |Jobs were divided among team members based on skill and experience, making progress faster and efficient. |Different languages may hinder team communication|We are trying to communicate actively.|
-||||
+
+7/02/2019 - 7/05/2019:
+Software problems were also encountered within the team dynamic, as team members who had not pre-installed the package found it difficult to install, resulting in team members falling behind in their work. This issue was solved through re-assigning work, as well as consistently attempting to remedy the installation issue.
+### 
+|Keep|Problems|Try|
+|----|--------|---|
+|Dynamic yet defined roles within the team|Setbacks with software, resulting in falling behind|Early preparation, as well as experimentation with other software packages|
+
  
 
 
