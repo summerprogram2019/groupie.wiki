@@ -13,15 +13,19 @@
 
 The goal of the first design iteration was to create and document the creation of a prototype application. This system would compose of an android application for individual use. A summary of the iteration goals is provided below:
 
+## Iteration Goals
+
+The goal of the first design iteration was to create and document the creation of a prototype application. This system would compose of an android application for individual use. A summary of the iteration goals is provided below:
+
 Our design process included:
-* The roles of each of our team members;
 * Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
-* An overview of our design, including system flow charts and paper prototypes, user interface
-* Beginning a comprehensive and detailed wiki outlining the project
-* Focus on main functions to begin designing
-  * A functional PHP-based server
-  * A login, welcome, preferences and user profile screen
-  * App features that allow users to communicate with each other and share events
+* An overview of our design, including system flow charts and paper prototypes, user interface;
+* Beginning a comprehensive and detailed wiki outlining the project;
+* Developing a design layout in Adobe XD; and
+* Focus on main functions to begin designing:
+  * A functional PHP-based server;
+  * A login, welcome, preferences and user profile screen; and
+  * Initial integration of the database with the frontend.
 
 
 ## Team Roles
