@@ -99,7 +99,8 @@ View the [Soft Design Specifications](https://github.com/summerprogram2019/group
 ### 
 |Keep|Problems|Try|
 |----|--------|---|
-|Division of jobs based on everyone skill and technology, it makes progress faster and efficient. We help each other. |Different language probably make team communication not easy.|We are trying to communicate actively.
+|Jobs were divided among team members based on skill and experience, making progress faster and efficient. |Different languages may hinder team communication|We are trying to communicate actively.|
+||||
  
 
 
