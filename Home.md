@@ -23,4 +23,4 @@ For quick access to the team list and description of team roles for this project
 ## 4. Project evaluation  
 * Evaluation will be based on participation in teamwork and the quality of your daily work. 
 * Finally, a presentation will be delivered on next Friday(Jun 15th) to share topics related to your documentation(20%), product demo and/or Prototype(20%), project solutions(30%), management and teamwork(20%) etc. 
-For detailed information, please refer to [Project-Rubric-Scoring-Criteria](https://github.com/SummerProgram2019/Project-Template/wiki/Project-Rubric-Scoring-Criteria). 
+* For detailed information, please refer to [Project-Rubric-Scoring-Criteria](https://github.com/SummerProgram2019/Project-Template/wiki/Project-Rubric-Scoring-Criteria). 
