@@ -46,6 +46,19 @@ Additionally, the team utilised GitHub's 'Issues' functionality to report bugs a
 #### [Issues-Groupie](https://github.com/summerprogram2019/groupie/issues)
 
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
+The first iteration of this project is to be completed on 5/07/2019. A breakdown of tasks with the estimated work hours is described in the below table. Note: Time estimates do not account for initial project brainstorm at the beginning of the week or time taken to learn a new language and framework for those who had not used Dart or Flutter before.
+###
+|Task|Estimate|
+|----|------|
+|Prototype Design|   10 |
+|Database Setup |   30 |
+|Login/Sign up screen|   5 |
+|Other login functionality|   5 |
+|Basic Home screen|   10 |
+|Profile page|   10 |
+|Initial database integration|   30 |
+
+
 
 #### Screen shots
 
@@ -83,22 +96,6 @@ View the [Soft Design Specifications] (https://github.com/summerprogram2019/grou
 * Leon: Prototype
 * Daisy:Related doc.
 * Leo:Database PHP
-### 08/07/19
-* Our group discuss the specific task about wiki, and added new task this week.  
-### 09/07/19
-* Brae pushed some breaking changes to master, so everyone should pull before they get to start.
-### 10/07/19
-* Laura: preparing PPT about presentation on Friday. 
-* Continue perfect project.
-* Leo:Database PHP endpoints
-### 11/07/19
-* PowerPoint about presentation 
-* Nikita:Apply to event
-* Continuing perfect project and related documents
-### 12/07/19
-* Perfect SDS documents
-* Perfect PowerPoint about presentation
-
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 * After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
