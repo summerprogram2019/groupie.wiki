@@ -60,9 +60,9 @@ The first iteration of this project is to be completed on 5/07/2019. A breakdown
 
 
 ## Documentation
-View the [Soft Design Specifications] (https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception] (https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
+View the [Soft Design Specifications](https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception](https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
 
-## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
+## Meeting Summaries
 ### 7/01/19
 * Our team Analysis APP’s users. 
 * Make sure user’s requirements and divide different roles of users.
