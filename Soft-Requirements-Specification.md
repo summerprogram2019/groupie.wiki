@@ -71,9 +71,10 @@ Groupie offers a platform for people to connect with other users who share simil
 |Hardware|Internet|Connect, Use online software|
 |Software|Github|Organized project,update task and process between members.|
 |Software|Android Studio||
-|Software||Database|
+|Software|My SQL|Database|
 |Software||User Interface design| 
-
+|Software|||
+|Software|
 
 
 
