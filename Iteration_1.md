@@ -118,6 +118,9 @@ Software problems were also encountered within the team dynamic, as team members
 
 
 ### Process, Methods & Tools
+* Prototype was developed with [AdobeXD](https://www.adobe.com/cn/products/xd.html)
+* Server was created using [PHP](https://www.php.net/)
+* Application was developed using [Dart](http://dart.goodev.org/) on the [Flutter](https://flutter.dev/) framework
 
-## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
+## Next Iteration Planning
 - Link to [Iter2](https://github.com/summerprogram2019/groupie/wiki/Iteration_2) page
