@@ -101,10 +101,7 @@ View the [Soft Design Specifications](https://github.com/summerprogram2019/group
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 7/01/2019:
-The division of labor among team members was discussed and finalized throughout the course of this day. We a
-
-* After first week and second, we understand our team and team member more clear. And we found some problem about team work. 
-* 7/01/19
+The division of labor among team members was discussed and finalized throughout the course of this day. 
 ### 
 |Keep|Problems|Try|
 |----|--------|---|
