@@ -64,8 +64,15 @@ Groupie offers a platform for people to connect with other users who share simil
 # Other / Non-functional Requirements
 ## Environmental Requirements
 ## Hardware Requirements
-
- 
+|Type|Tool|Used for|
+|----|----|--------|
+|Hardware|Computer|Needed for programming, coding|
+|Hardware|Mobile Device|Test APP|
+|Hardware|Internet|Connect, Use online software|
+|Software|Github|Organized project,update task and process between members.|
+|Software|Android Studio||
+|Software||Database|
+|Software||User Interface design| 
 
 
 
