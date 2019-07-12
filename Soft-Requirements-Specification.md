@@ -70,11 +70,10 @@ Groupie offers a platform for people to connect with other users who share simil
 |Hardware|Mobile Device|Test APP|
 |Hardware|Internet|Connect, Use online software|
 |Software|Github|Organized project,update task and process between members.|
-|Software|Android Studio||
-|Software|My SQL|Database|
-|Software||User Interface design| 
-|Software|||
-|Software|
+|Software|Android Studio|the primary development kit for application development. |
+|Language|My SQL|Database|
+|Language|Dart&Flutter|The language chosen for development was Dart, with flutter toolkit components,UI design|
+
 
 
 
