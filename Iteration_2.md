@@ -5,7 +5,6 @@
 * [Documentation](#Documentation)
 * [Meeting Summaries](#Meeting-Summaries)
 * [Retrospective](#Retrospective)
-* [Process, Methods & Tools](Process-Methods--Tools)
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
 ## Iteration Goals
@@ -44,7 +43,7 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 |Event Preview|   5|
 |Formatting|   5|
 
-###Screen shots
+### Screen shots
 * Finalise Iteration 1 (9/07/2019)
 * Settings Screen (9/07/2019)
 * Create Events screens (10/07/2019)
