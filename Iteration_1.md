@@ -25,7 +25,6 @@ Our design process included:
 
 
 ## Team Roles
-# Roles and Task
 ###
 |Name|Degree|1st Role|2nd Role|
 |----|------|--------|--------|
