@@ -67,7 +67,7 @@ Groupie offers a platform for people to connect with other users who share simil
 |Type|Tool|Used for|
 |----|----|--------|
 |Hardware|Computer|Needed for programming, coding|
-|Hardware|Mobile Device|Test APP|
+|Hardware|Mobile Device|Test and Operate APP|
 |Hardware|Internet|Connect, Use online software|
 |Software|Github|Organized project,update task and process between members.|
 |Software|Android Studio|the primary development kit for application development. |
