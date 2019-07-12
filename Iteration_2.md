@@ -45,16 +45,16 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 |Formatting|   5|
 
 ###Screen shots
-Finalise Iteration 1 (9/07/2019)
-Settings Screen (9/07/2019)
-Create Events screens (10/07/2019)
-Edit Profile (10/07/2019)
-Accept/Decline event on swipe (11/07/2019)
-Navigation (11/07/2019)
-Upcoming Events Page (11/07/2019)
-Event Preview (11/07/2019)
-Formatting (11/07/2019)
-Product Finalisation (12/07/2019)
+* Finalise Iteration 1 (9/07/2019)
+* Settings Screen (9/07/2019)
+* Create Events screens (10/07/2019)
+* Edit Profile (10/07/2019)
+* Accept/Decline event on swipe (11/07/2019)
+* Navigation (11/07/2019)
+* Upcoming Events Page (11/07/2019)
+* Event Preview (11/07/2019)
+* Formatting (11/07/2019)
+* Product Finalisation (12/07/2019)
 
 ## Documentation
 Documentation of the project continued in this second iteration phase of the program, following the same design and requirement specifications that were outlined in [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1)
