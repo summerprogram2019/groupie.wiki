@@ -27,29 +27,12 @@
 The below diagram outlines how the application interacts with the server and the client.
 ![](https://github.com/summerprogram2019/groupie/blob/master/1.png)
 
-### CRC Cards & Class Diagrams
+### Class Structure
+The below image outlines the class structure for the project and how the classes are broken down into packages.  
+![](https://raw.githubusercontent.com/summerprogram2019/groupie/master/tree.png)
 
-### Behaviour : Sequence and/or State Diagrams
+### Wireframes
+The prototype for the project was created in AdobeXD and can be found [here](https://xd.adobe.com/spec/641cc36c-c8b3-43fa-6681-158457c074d2-122d/).
 
-### Persistence
-
-### Non-functional Requirements
-
-#### Security
-
-### Initial Test Plan (optional)
-
-### Wireframes[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#6-user-interface-prototype)]
-
-## Related Tools
-
-### Modeling Tools
-
-- [Astah](http://astah.net/tutorial)
-- [StarUML](http://staruml.io)
-
-### Prototyping Tools
-
-- [Axure](https://www.axure.com)
 
  
