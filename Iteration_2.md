@@ -24,8 +24,9 @@ Our design process included:
   * View upcoming events.
 
 ## Task Management
-The team continued to refer to and regularly update the trello board that was create at the beginning of the development phase. 
 ### [Groupie Trello Board](https://trello.com/b/YSYcmq54/dumplingsgroupie)
+The team continued to refer to and regularly update the trello board that was create at the beginning of the development phase. 
+
 
 ### Task Estimation
 The final iteration for the summer program ends on 12/07/2019 with a afternoon presentation. In order to meet this milestone, the following estimation of work was devised.
@@ -46,7 +47,7 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 ## Documentation
 Documentation of the project continued in this second iteration phase of the program, following the same design and requirement specifications that were outlined in [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1)
 
-## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
+## Meeting Summaries
 ### 7/08/19
 * Our group discuss the specific task about wiki, and added new task this week.  
 ### 7/09/19
@@ -60,13 +61,10 @@ Documentation of the project continued in this second iteration phase of the pro
 * Nikita:Apply to event
 * Continuing perfect project and related documents
 
-## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
+## Retrospective
 * There were some issues with familiarity in the chosen programming language (Dart), as well as problems using Android Studio and the built-in emulators. This was solved through online research, as well as patience (the Android Studio SDK is tedious to download)
 * We also encountered some difficulties with team cohesion, specifically the allocation of roles, who was doing what, etc. To remedy this, a Trello board was created and followed.
 
-
-### Process, Methods & Tools
-
-## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
+## Next Iteration Planning
 Iteration 3 will involve a business model
 - Link to [[Iter3]()] page
