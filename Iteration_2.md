@@ -42,35 +42,6 @@ A team Trello board was created for effective time and task management. Click [h
 View the [Soft Design Specifications] (https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception] (https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
 
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
-### 01/07/19
-* Our team Analysis APP’s users. 
-* Make sure user’s requirements and divide different roles of users.
-### 02/07/19
-* Make sure personal role in team 
-* Divide personal responsibility
-* Begin to build basic structure
-### 03/07/19
-* Eliza: View function
-* Laura: Friend Verification
-* Brae:  Filter based on param
-* Nikita: UI design,database design
-* Leon: UI design
-### 04/07/19
-* Eliza: Mobile login/signup Screens
-* Laura: User profile
-* Nikita: Set up AVD, Add a new event
-* Brae:set up remote server, Fixing Eliza
-* Leon: Prototype
-* Daisy:User documentation
-* Leo:Database PHP
-### 05/07/19
-* Eliza: Mobile login/signup Screens,Fixing Brae
-* Laura: User profile
-* Nikita: Set up AVD, Add a new event
-* Brae:Fixing Eliza, set up remote Server
-* Leon: Prototype
-* Daisy:Related doc.
-* Leo:Database PHP
 ### 08/07/19
 * Our group discuss the specific task about wiki, and added new task this week.  
 ### 09/07/19
