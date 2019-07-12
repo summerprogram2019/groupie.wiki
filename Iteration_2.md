@@ -42,15 +42,15 @@ A team Trello board was created for effective time and task management. Click [h
 View the [Soft Design Specifications] (https://github.com/summerprogram2019/groupie/wiki/Soft-Design-Specification) and the [Software Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification) and the [Project Inception] (https://github.com/summerprogram2019/groupie/wiki/Project-inception) for full details of our design documentation.
 
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
-### 08/07/19
+### 7/08/19
 * Our group discuss the specific task about wiki, and added new task this week.  
-### 09/07/19
+### 7/09/19
 * Brae pushed some breaking changes to master, so everyone should pull before they get to start.
-### 10/07/19
+### 7/10/19
 * Laura: preparing PPT about presentation on Friday. 
 * Continue perfect project.
 * Leo:Database PHP endpoints
-### 11/07/19
+### 7/11/19
 * PowerPoint about presentation 
 * Nikita:Apply to event
 * Continuing perfect project and related documents
