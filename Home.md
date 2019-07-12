@@ -1,5 +1,7 @@
 Welcome to the project-template wiki!
-For these two weeks, we need to translate the idea of your product to a product demo and a solution as well.  
+
+This wiki details the conception, design and synthesis process of our mobile application Groupie.
+
 ##  1. Quick Access: Requirements and Design  
   Please refer to these documents for an overview of the project, Groupie, and the process behind its development:
   * [Soft Requirements Specification](https://github.com/summerprogram2019/groupie/wiki/Soft-Requirements-Specification).
@@ -19,5 +21,6 @@ For quick access to the team list and description of team roles for this project
 ### [Groupie-Roles](https://github.com/summerprogram2019/groupie/wiki/Team-Roles)
 
 ## 4. Project evaluation  
-* Evaluation will be based on your participation in teamwork and the quality of your daily work. 
-* Finally, a presentation will be delivered on next Friday(Jun 15th) to share topics related to your documentation(20%), product demo and/or Prototype(20%), project solutions(30%), management and teamwork(20%) etc. For detailed information, please refer to [Project-Rubric-Scoring-Criteria](https://github.com/SummerProgram2019/Project-Template/wiki/Project-Rubric-Scoring-Criteria). 
+* Evaluation will be based on participation in teamwork and the quality of your daily work. 
+* Finally, a presentation will be delivered on next Friday(Jun 15th) to share topics related to your documentation(20%), product demo and/or Prototype(20%), project solutions(30%), management and teamwork(20%) etc. 
+For detailed information, please refer to [Project-Rubric-Scoring-Criteria](https://github.com/SummerProgram2019/Project-Template/wiki/Project-Rubric-Scoring-Criteria). 
