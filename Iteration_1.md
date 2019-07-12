@@ -100,7 +100,7 @@ View the [Soft Design Specifications](https://github.com/summerprogram2019/group
 * Daisy: Related doc.
 * Leo: Database PHP
 
-## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
+## Retrospective
 7/01/2019:
 The division of labor among team members was discussed and finalized throughout the course of this day. Some issues were encountered with inter-team communication, as the cross-cultural aspect of our team means that there is no common first language shared amongst the team.
 ### 
@@ -115,7 +115,6 @@ Software problems were also encountered within the team dynamic, as team members
 |----|--------|---|
 |Dynamic yet defined roles within the team|Setbacks with software, resulting in falling behind|Early preparation, as well as experimentation with other software packages|
 
- 
 
 
 ### Process, Methods & Tools
