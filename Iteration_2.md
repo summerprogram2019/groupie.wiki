@@ -35,7 +35,7 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 |----|------|
 |Finalise Iteration 1|   20 |
 |Create Event screens|   30 |
-|Accept/Decline event on Swipe|   20 |
+|Accept/Decline event on swipe|   20 |
 |Settings screen|   10 |
 |Navigation|   10|
 |Edit Profile (incl. update profile picture)|   15 |
@@ -44,21 +44,33 @@ The final iteration for the summer program ends on 12/07/2019 with a afternoon p
 |Event Preview|   5|
 |Formatting|   5|
 
+###Screen shots
+Finalise Iteration 1 (9/07/2019)
+Settings Screen (9/07/2019)
+Create Events screens (10/07/2019)
+Edit Profile (10/07/2019)
+Accept/Decline event on swipe (11/07/2019)
+Navigation (11/07/2019)
+Upcoming Events Page (11/07/2019)
+Event Preview (11/07/2019)
+Formatting (11/07/2019)
+Product Finalisation (12/07/2019)
+
 ## Documentation
 Documentation of the project continued in this second iteration phase of the program, following the same design and requirement specifications that were outlined in [Iteration_1](https://github.com/SummerProgram2019/groupie/wiki/Iteration_1)
 
 ## Meeting Summaries
 ### 7/08/19
-* Our group discuss the specific task about wiki, and added new task this week.  
+* Review of completed work and what is to come. Tasks that are now out of scope were moved to stretch goals. Discussion also included a specific task breakdown of roles regarding the wiki.  
 ### 7/09/19
 * Brae pushed some breaking changes to master, so everyone should pull before they get to start.
 ### 7/10/19
 * Laura: preparing PPT about presentation on Friday. 
 * Continue perfect project.
-* Leo:Database PHP endpoints
+* Leo: Database PHP endpoints
 ### 7/11/19
 * PowerPoint about presentation 
-* Nikita:Apply to event
+* Nikita: Apply to event
 * Continuing perfect project and related documents
 
 ## Retrospective
